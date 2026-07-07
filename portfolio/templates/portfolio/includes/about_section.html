@@ -1,0 +1,41 @@
+{% load static %}
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+    
+    <div class="relative">
+        <div class="absolute -inset-4 bg-gradient-to-r from-purple-500 to-pink-500 rounded-3xl blur opacity-30"></div>
+        <img src="{% static 'images/dip.jpg' %}" alt="Dip" class="relative rounded-3xl w-full object-cover shadow-2xl border border-white/10">
+    </div>
+
+    <div>
+        <h2 class="text-pink-500 font-medium tracking-widest uppercase mb-4" >
+            About Me
+        </h2>
+        
+        <h1 class="text-4xl md:text-6xl font-bold mb-8">
+            Architecting the <br> <span class="gradient-text">Logic</span> behind the web.
+        </h1>
+        
+        <p class="text-lg opacity-70 leading-relaxed mb-6">
+            Hi, I'm Dip, a dedicated **Backend Developer** based in Bangladesh. I specialize in building robust, scalable, and secure server-side applications.
+        </p>
+        <p class="text-lg opacity-70 leading-relaxed mb-10">
+            With core expertise in **Python** and **Django**, I focus on API development, database optimization, and system architecture. I enjoy solving complex structural problems and ensuring data flows efficiently and securely.
+        </p>
+        <div class="grid grid-cols-3 gap-8 border-t border-white/10 pt-10" >
+            <div>
+                <h3 class="text-3xl font-bold">02+</h3>
+                <p class="text-sm opacity-50 uppercase">Years Experience</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-bold">20+</h3>
+                <p class="text-sm opacity-50 uppercase">Systems Built</p>
+            </div>
+            <div>
+                <h3 class="text-3xl font-bold">15+</h3>
+                <p class="text-sm opacity-50 uppercase">API Endpoints</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+

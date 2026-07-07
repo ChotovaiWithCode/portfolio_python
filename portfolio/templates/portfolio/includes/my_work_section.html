@@ -1,0 +1,15 @@
+<h2 class="text-3xl font-bold mb-10 text-center">My latest work</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+    {% for project in projects %}
+    <div class="bg-white/5 p-4 rounded-3xl border border-white/10">
+        <img src="{{ project.image.url }}" class="rounded-2xl w-full h-64 object-cover">
+        <div class="flex justify-between items-center mt-4">
+            <div>
+                <h3 class="font-bold">{{ project.title }}</h3>
+                <p class="text-sm opacity-60">{{ project.category }}</p>
+            </div>
+            <div class="w-10 h-10 border rounded-full flex items-center justify-center">↗</div>
+        </div>
+    </div>
+    {% endfor %}
+</div>

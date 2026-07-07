@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Dip Portfolio{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { 
+            background-color: #0d0118; /* আপনার অরিজিনাল ডার্ক কালার */
+            color: white; 
+            font-family: 'Inter', sans-serif; 
+            overflow-x: hidden;
+        }
+
+        /* গ্রাডিয়েন্ট টেক্সট এবং বাটন */
+        .gradient-text { background: linear-gradient(to right, #cf5af0, #6366f1); -webkit-background-clip: text; color: transparent; }
+        .btn-gradient { background: linear-gradient(to right, #bc3cd3, #6d28d9); }
+
+        /* গ্লাস কার্ড স্টাইল */
+        .glass-container {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* ব্যাকগ্রাউন্ড অ্যানিমেশন */
+        @keyframes pulse-slow {
+            0%, 100% { transform: scale(1); opacity: 0.3; }
+            50% { transform: scale(1.1); opacity: 0.5; }
+        }
+        .bg-glow { animation: pulse-slow 8s infinite ease-in-out; }
+    </style>
+</head>
+<body class="relative min-h-screen">
+
+    <div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none">
+        <div class="bg-glow absolute top-[-10%] left-[-5%] w-[500px] h-[500px] bg-purple-600/20 rounded-full blur-[120px]"></div>
+        <div class="bg-glow absolute bottom-[10%] right-[-5%] w-[600px] h-[600px] bg-pink-600/20 rounded-full blur-[150px]" style="animation-delay: 4s;"></div>
+    </div>
+
+    {% include 'portfolio/includes/navbar.html' %}
+
+    <main class="relative z-10">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    {% include 'portfolio/includes/footer.html' %}
+
+    
+
+    {% include 'portfolio/includes/scripts.html' %}
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+{% extends 'portfolio/base.html' %}
+
+{% block content %}
+    <section class="text-center mt-20 px-4">
+        {% load static %} 
+        <img src="{% static 'images/dip.jpg' %}" class="rounded-full mx-auto mb-4 border-4 border-purple-500 w-32 h-32 object-cover shadow-[0_0_20px_rgba(168,85,247,0.4)]">
+        
+        <p class="text-lg opacity-80">Hi! I'm Dip</p>
+        
+        <h1 class="text-5xl md:text-7xl font-serif mt-4 max-w-4xl mx-auto">
+            Backend Web Developer specialized in 
+            <br>
+            <span id="typed" class="gradient-text"></span>
+        </h1>
+
+        <div class="mt-8 flex justify-center space-x-4">
+            <a href="{% url 'contact' %}" class="btn-gradient px-8 py-3 rounded-full hover:scale-105 transition">contact me →</a>
+            <a href="#" class="border border-white/20 px-8 py-3 rounded-full hover:bg-white/5 transition">my resume ↓</a>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto mt-32 px-4">
+        {% include 'portfolio/includes/about_section.html' %}
+    </section>
+
+    <section id="skills" class="max-w-6xl mx-auto mt-32 px-4">
+        {% include 'portfolio/includes/skills_section.html' %}
+    </section>
+
+    <section class="max-w-6xl mx-auto mt-32 px-4">
+        {% include 'portfolio/includes/my_work_section.html' %}
+    </section>
+
+    <section class="max-w-6xl mx-auto mt-32 px-4">
+        {% include 'portfolio/includes/contact_section.html' %}
+    </section>
+{% endblock%}
